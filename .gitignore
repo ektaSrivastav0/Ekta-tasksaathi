@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+target/
+.gradle/
+.idea/
+*.class
+*.jar
+*.war
+*.ear
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads directory
+WebContent/uploads/*
+!WebContent/uploads/.gitkeep
